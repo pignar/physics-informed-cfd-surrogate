@@ -1,0 +1,11 @@
+﻿# Imported by the copied scientific Python sources.
+# Versions were not locked in the original project; Python 3.12 was recorded locally.
+numpy
+pandas
+scipy
+matplotlib
+tqdm
+torch
+scikit-learn
+Pillow
+# Optional for PIPN/model_3/run_fold_meta_ml.py: xgboost, shap

@@ -1,0 +1,22 @@
+{
+  "preset": "centro_citta",
+  "N": 200,
+  "sim": {
+    "steps": 12000,
+    "u0": 0.06,
+    "nu": 0.025,
+    "D": 0.015,
+    "ramp_steps": 1200
+  },
+  "grid": {
+    "nx": 200,
+    "ny": 80
+  },
+  "generation": {
+    "obstacle_scale": 1.2,
+    "source_y_band": [
+      0.15,
+      0.85
+    ]
+  }
+}

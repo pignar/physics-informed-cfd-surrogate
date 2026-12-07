@@ -1,0 +1,31 @@
+﻿# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+Thumbs.db
+
+# Locally generated runs and temporary files
+outputs/
+results_fold*/
+*.tmp
+*.bak
+*.log
+
+# Full data archives and local backups
+*.zip
+*.tar.gz
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Internal project reports
+REPORT_*.md

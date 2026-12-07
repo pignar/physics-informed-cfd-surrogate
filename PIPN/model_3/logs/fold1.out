@@ -1,0 +1,410 @@
+[INFO] Fold=1
+[INFO] TRAIN=splits/fold1/train.txt
+[INFO] VAL=splits/fold1/val.txt
+[INFO] STATS=stats/stats_fold1.json
+[INFO] CKPT=ckpts/fold1_best.pt
+[train] device: cuda
+[train] PIPN params: 174,980
+[epoch 001] train/loss=1.6900e+00 (sup=1.6209e+00, div=3.8806e-01, bc=1.6477e-01, sm=0.0000e+00, tb=7.4084e-02, back=2.0149e-01) | val/L_sup=1.6423e+00 | 19.8s
+       val MSE: Ux=4.578e-01, Uy=5.253e-01, p=3.557e-01, C=3.035e-01
+       val MAE: Ux=5.090e-01, Uy=3.736e-01, p=3.651e-01, C=3.139e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.6423e+00)
+[epoch 002] train/loss=1.3874e+00 (sup=1.3501e+00, div=3.0870e-03, bc=2.1805e-01, sm=0.0000e+00, tb=7.3014e-02, back=2.3206e-01) | val/L_sup=1.4288e+00 | 9.5s
+       val MSE: Ux=3.635e-01, Uy=5.050e-01, p=3.407e-01, C=2.196e-01
+       val MAE: Ux=4.448e-01, Uy=3.481e-01, p=3.551e-01, C=2.844e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.4288e+00)
+[epoch 003] train/loss=1.2669e+00 (sup=1.2274e+00, div=4.7950e-04, bc=2.3608e-01, sm=0.0000e+00, tb=7.2961e-02, back=2.4363e-01) | val/L_sup=1.3817e+00 | 9.9s
+       val MSE: Ux=3.508e-01, Uy=4.703e-01, p=3.149e-01, C=2.457e-01
+       val MAE: Ux=4.333e-01, Uy=3.446e-01, p=3.376e-01, C=2.774e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.3817e+00)
+[epoch 004] train/loss=1.1867e+00 (sup=1.1425e+00, div=4.2055e-04, bc=2.7484e-01, sm=0.0000e+00, tb=7.7642e-02, back=2.5716e-01) | val/L_sup=1.3646e+00 | 8.8s
+       val MSE: Ux=3.585e-01, Uy=4.427e-01, p=3.135e-01, C=2.499e-01
+       val MAE: Ux=4.413e-01, Uy=3.313e-01, p=3.532e-01, C=3.356e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.3646e+00)
+[epoch 005] train/loss=1.1088e+00 (sup=1.0615e+00, div=4.8678e-04, bc=3.0545e-01, sm=0.0000e+00, tb=7.9369e-02, back=2.5390e-01) | val/L_sup=1.1413e+00 | 9.1s
+       val MSE: Ux=2.837e-01, Uy=4.145e-01, p=2.503e-01, C=1.928e-01
+       val MAE: Ux=3.888e-01, Uy=3.187e-01, p=2.982e-01, C=2.347e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.1413e+00)
+[epoch 006] train/loss=1.0754e+00 (sup=1.0254e+00, div=5.0061e-04, bc=3.3053e-01, sm=0.0000e+00, tb=8.1431e-02, back=2.5546e-01) | val/L_sup=1.1041e+00 | 9.2s
+       val MSE: Ux=2.656e-01, Uy=4.088e-01, p=2.483e-01, C=1.814e-01
+       val MAE: Ux=3.664e-01, Uy=3.236e-01, p=2.902e-01, C=2.612e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=1.1041e+00)
+[epoch 007] train/loss=9.6667e-01 (sup=9.1146e-01, div=6.2875e-04, bc=3.7240e-01, sm=0.0000e+00, tb=8.5738e-02, back=2.7245e-01) | val/L_sup=1.1758e+00 | 9.0s
+       val MSE: Ux=2.788e-01, Uy=4.309e-01, p=2.285e-01, C=2.377e-01
+       val MAE: Ux=3.855e-01, Uy=3.609e-01, p=2.924e-01, C=3.262e-01
+[epoch 008] train/loss=9.2345e-01 (sup=8.6622e-01, div=6.5959e-04, bc=3.9177e-01, sm=0.0000e+00, tb=8.8852e-02, back=2.7091e-01) | val/L_sup=9.7807e-01 | 9.1s
+       val MSE: Ux=2.180e-01, Uy=3.913e-01, p=2.128e-01, C=1.560e-01
+       val MAE: Ux=3.436e-01, Uy=3.189e-01, p=2.945e-01, C=2.291e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=9.7807e-01)
+[epoch 009] train/loss=8.7871e-01 (sup=8.2046e-01, div=6.3771e-04, bc=4.0126e-01, sm=0.0000e+00, tb=8.8517e-02, back=2.7273e-01) | val/L_sup=8.9452e-01 | 8.8s
+       val MSE: Ux=1.915e-01, Uy=3.832e-01, p=1.824e-01, C=1.374e-01
+       val MAE: Ux=3.156e-01, Uy=3.142e-01, p=2.495e-01, C=2.149e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=8.9452e-01)
+[epoch 010] train/loss=8.3616e-01 (sup=7.7613e-01, div=1.0102e-03, bc=4.2095e-01, sm=0.0000e+00, tb=9.2937e-02, back=2.6373e-01) | val/L_sup=9.1728e-01 | 8.5s
+       val MSE: Ux=2.156e-01, Uy=3.491e-01, p=1.795e-01, C=1.731e-01
+       val MAE: Ux=3.354e-01, Uy=2.946e-01, p=2.463e-01, C=2.492e-01
+[epoch 011] train/loss=8.0149e-01 (sup=7.4052e-01, div=7.8821e-04, bc=4.2764e-01, sm=0.0000e+00, tb=9.4336e-02, back=2.6831e-01) | val/L_sup=8.0061e-01 | 8.7s
+       val MSE: Ux=1.675e-01, Uy=3.508e-01, p=1.441e-01, C=1.382e-01
+       val MAE: Ux=2.925e-01, Uy=3.079e-01, p=2.298e-01, C=2.012e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=8.0061e-01)
+[epoch 012] train/loss=7.7117e-01 (sup=7.0704e-01, div=7.0656e-04, bc=4.5282e-01, sm=0.0000e+00, tb=9.8288e-02, back=2.7711e-01) | val/L_sup=9.0569e-01 | 8.9s
+       val MSE: Ux=2.277e-01, Uy=3.593e-01, p=1.727e-01, C=1.460e-01
+       val MAE: Ux=3.424e-01, Uy=3.033e-01, p=2.537e-01, C=2.147e-01
+[epoch 013] train/loss=7.4647e-01 (sup=6.8163e-01, div=1.0414e-03, bc=4.6072e-01, sm=0.0000e+00, tb=9.9964e-02, back=2.7334e-01) | val/L_sup=7.8398e-01 | 9.0s
+       val MSE: Ux=1.667e-01, Uy=3.329e-01, p=1.508e-01, C=1.336e-01
+       val MAE: Ux=2.899e-01, Uy=2.946e-01, p=2.216e-01, C=2.023e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=7.8398e-01)
+[epoch 014] train/loss=7.1068e-01 (sup=6.4320e-01, div=8.1138e-04, bc=4.8464e-01, sm=0.0000e+00, tb=1.0244e-01, back=2.7617e-01) | val/L_sup=8.6151e-01 | 9.1s
+       val MSE: Ux=1.927e-01, Uy=3.060e-01, p=1.580e-01, C=2.048e-01
+       val MAE: Ux=3.146e-01, Uy=2.815e-01, p=2.421e-01, C=2.728e-01
+[epoch 015] train/loss=7.0739e-01 (sup=6.3914e-01, div=8.3789e-04, bc=4.9267e-01, sm=0.0000e+00, tb=1.0657e-01, back=2.7156e-01) | val/L_sup=7.4419e-01 | 9.0s
+       val MSE: Ux=1.464e-01, Uy=3.413e-01, p=1.150e-01, C=1.415e-01
+       val MAE: Ux=2.819e-01, Uy=2.969e-01, p=2.112e-01, C=2.325e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=7.4419e-01)
+[epoch 016] train/loss=6.8770e-01 (sup=6.1886e-01, div=8.3005e-04, bc=4.9587e-01, sm=0.0000e+00, tb=1.0500e-01, back=2.7842e-01) | val/L_sup=6.5923e-01 | 9.0s
+       val MSE: Ux=1.433e-01, Uy=2.759e-01, p=1.117e-01, C=1.284e-01
+       val MAE: Ux=2.664e-01, Uy=2.637e-01, p=2.080e-01, C=2.083e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=6.5923e-01)
+[epoch 017] train/loss=6.6039e-01 (sup=5.9054e-01, div=6.6025e-04, bc=5.0603e-01, sm=0.0000e+00, tb=1.0823e-01, back=2.7535e-01) | val/L_sup=6.7472e-01 | 8.8s
+       val MSE: Ux=1.330e-01, Uy=2.817e-01, p=1.142e-01, C=1.458e-01
+       val MAE: Ux=2.600e-01, Uy=2.639e-01, p=2.085e-01, C=2.175e-01
+[epoch 018] train/loss=6.5509e-01 (sup=5.8511e-01, div=8.0550e-04, bc=5.0687e-01, sm=0.0000e+00, tb=1.0909e-01, back=2.7517e-01) | val/L_sup=7.0308e-01 | 8.9s
+       val MSE: Ux=1.617e-01, Uy=3.027e-01, p=9.888e-02, C=1.397e-01
+       val MAE: Ux=2.843e-01, Uy=2.767e-01, p=2.021e-01, C=2.194e-01
+[epoch 019] train/loss=6.3654e-01 (sup=5.6423e-01, div=6.5813e-04, bc=5.2628e-01, sm=0.0000e+00, tb=1.0973e-01, back=2.8257e-01) | val/L_sup=6.6909e-01 | 9.7s
+       val MSE: Ux=1.372e-01, Uy=2.822e-01, p=1.200e-01, C=1.298e-01
+       val MAE: Ux=2.635e-01, Uy=2.647e-01, p=2.113e-01, C=2.092e-01
+[epoch 020] train/loss=6.2416e-01 (sup=5.5199e-01, div=7.8835e-04, bc=5.2442e-01, sm=0.0000e+00, tb=1.1121e-01, back=2.8174e-01) | val/L_sup=6.0746e-01 | 8.9s
+       val MSE: Ux=1.513e-01, Uy=2.693e-01, p=7.556e-02, C=1.113e-01
+       val MAE: Ux=2.818e-01, Uy=2.654e-01, p=1.809e-01, C=1.857e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=6.0746e-01)
+[epoch 021] train/loss=6.1619e-01 (sup=5.4302e-01, div=1.6472e-03, bc=5.3527e-01, sm=0.0000e+00, tb=1.1107e-01, back=2.7849e-01) | val/L_sup=6.2111e-01 | 8.7s
+       val MSE: Ux=1.315e-01, Uy=2.844e-01, p=8.001e-02, C=1.252e-01
+       val MAE: Ux=2.620e-01, Uy=2.716e-01, p=1.836e-01, C=1.927e-01
+[epoch 022] train/loss=6.0973e-01 (sup=5.3657e-01, div=6.3362e-04, bc=5.3309e-01, sm=0.0000e+00, tb=1.1218e-01, back=2.8345e-01) | val/L_sup=6.0550e-01 | 8.9s
+       val MSE: Ux=1.082e-01, Uy=2.914e-01, p=9.137e-02, C=1.145e-01
+       val MAE: Ux=2.377e-01, Uy=2.633e-01, p=2.073e-01, C=1.949e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=6.0550e-01)
+[epoch 023] train/loss=5.9545e-01 (sup=5.2168e-01, div=9.7200e-04, bc=5.3930e-01, sm=0.0000e+00, tb=1.1181e-01, back=2.8316e-01) | val/L_sup=5.5228e-01 | 8.8s
+       val MSE: Ux=1.132e-01, Uy=2.504e-01, p=6.849e-02, C=1.202e-01
+       val MAE: Ux=2.381e-01, Uy=2.468e-01, p=1.777e-01, C=1.950e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=5.5228e-01)
+[epoch 024] train/loss=5.9048e-01 (sup=5.1652e-01, div=9.7757e-04, bc=5.4107e-01, sm=0.0000e+00, tb=1.1480e-01, back=2.8036e-01) | val/L_sup=6.1505e-01 | 8.8s
+       val MSE: Ux=1.168e-01, Uy=2.917e-01, p=9.832e-02, C=1.083e-01
+       val MAE: Ux=2.446e-01, Uy=2.824e-01, p=1.898e-01, C=1.832e-01
+[epoch 025] train/loss=5.7851e-01 (sup=5.0329e-01, div=5.8568e-04, bc=5.5346e-01, sm=0.0000e+00, tb=1.1378e-01, back=2.8240e-01) | val/L_sup=5.6780e-01 | 8.3s
+       val MSE: Ux=1.142e-01, Uy=2.522e-01, p=8.768e-02, C=1.138e-01
+       val MAE: Ux=2.413e-01, Uy=2.512e-01, p=1.924e-01, C=1.922e-01
+[epoch 026] train/loss=5.6938e-01 (sup=4.9394e-01, div=5.9262e-04, bc=5.5359e-01, sm=0.0000e+00, tb=1.1663e-01, back=2.8369e-01) | val/L_sup=5.5556e-01 | 8.9s
+       val MSE: Ux=1.166e-01, Uy=2.533e-01, p=7.108e-02, C=1.146e-01
+       val MAE: Ux=2.443e-01, Uy=2.518e-01, p=1.762e-01, C=1.885e-01
+[epoch 027] train/loss=5.5121e-01 (sup=4.7530e-01, div=5.4339e-04, bc=5.5763e-01, sm=0.0000e+00, tb=1.1443e-01, back=2.8742e-01) | val/L_sup=5.4042e-01 | 8.3s
+       val MSE: Ux=1.133e-01, Uy=2.635e-01, p=6.278e-02, C=1.008e-01
+       val MAE: Ux=2.400e-01, Uy=2.532e-01, p=1.656e-01, C=1.836e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=5.4042e-01)
+[epoch 028] train/loss=5.5826e-01 (sup=4.8155e-01, div=5.5340e-04, bc=5.6694e-01, sm=0.0000e+00, tb=1.1449e-01, back=2.8476e-01) | val/L_sup=5.4162e-01 | 8.5s
+       val MSE: Ux=1.095e-01, Uy=2.492e-01, p=7.937e-02, C=1.036e-01
+       val MAE: Ux=2.366e-01, Uy=2.605e-01, p=1.967e-01, C=1.784e-01
+[epoch 029] train/loss=5.4117e-01 (sup=4.6465e-01, div=5.0811e-04, bc=5.6457e-01, sm=0.0000e+00, tb=1.1561e-01, back=2.8469e-01) | val/L_sup=5.5873e-01 | 8.6s
+       val MSE: Ux=1.170e-01, Uy=2.562e-01, p=6.676e-02, C=1.188e-01
+       val MAE: Ux=2.475e-01, Uy=2.515e-01, p=1.750e-01, C=1.836e-01
+[epoch 030] train/loss=5.3139e-01 (sup=4.5397e-01, div=6.0688e-04, bc=5.7285e-01, sm=0.0000e+00, tb=1.1726e-01, back=2.8423e-01) | val/L_sup=5.9049e-01 | 8.5s
+       val MSE: Ux=1.318e-01, Uy=2.694e-01, p=7.136e-02, C=1.179e-01
+       val MAE: Ux=2.630e-01, Uy=2.562e-01, p=1.814e-01, C=1.972e-01
+[epoch 031] train/loss=5.3695e-01 (sup=4.5985e-01, div=5.2731e-04, bc=5.6959e-01, sm=0.0000e+00, tb=1.1525e-01, back=2.8646e-01) | val/L_sup=5.2534e-01 | 8.6s
+       val MSE: Ux=1.064e-01, Uy=2.479e-01, p=6.832e-02, C=1.027e-01
+       val MAE: Ux=2.372e-01, Uy=2.428e-01, p=1.741e-01, C=1.732e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=5.2534e-01)
+[epoch 032] train/loss=5.2066e-01 (sup=4.4229e-01, div=6.8614e-04, bc=5.8154e-01, sm=0.0000e+00, tb=1.1713e-01, back=2.8588e-01) | val/L_sup=4.9200e-01 | 9.0s
+       val MSE: Ux=1.018e-01, Uy=2.294e-01, p=6.741e-02, C=9.335e-02
+       val MAE: Ux=2.291e-01, Uy=2.350e-01, p=1.880e-01, C=1.681e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.9200e-01)
+[epoch 033] train/loss=5.1952e-01 (sup=4.4111e-01, div=4.7686e-04, bc=5.8206e-01, sm=0.0000e+00, tb=1.1776e-01, back=2.8533e-01) | val/L_sup=4.7670e-01 | 8.2s
+       val MSE: Ux=9.706e-02, Uy=2.238e-01, p=6.018e-02, C=9.571e-02
+       val MAE: Ux=2.229e-01, Uy=2.328e-01, p=1.668e-01, C=1.732e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.7670e-01)
+[epoch 034] train/loss=5.2040e-01 (sup=4.4232e-01, div=4.5792e-04, bc=5.7993e-01, sm=0.0000e+00, tb=1.1692e-01, back=2.8394e-01) | val/L_sup=5.1899e-01 | 8.7s
+       val MSE: Ux=1.010e-01, Uy=2.357e-01, p=7.915e-02, C=1.031e-01
+       val MAE: Ux=2.279e-01, Uy=2.431e-01, p=1.886e-01, C=1.863e-01
+[epoch 035] train/loss=5.0735e-01 (sup=4.2796e-01, div=4.7945e-04, bc=5.8920e-01, sm=0.0000e+00, tb=1.1853e-01, back=2.8981e-01) | val/L_sup=4.9068e-01 | 8.0s
+       val MSE: Ux=1.032e-01, Uy=2.320e-01, p=5.967e-02, C=9.581e-02
+       val MAE: Ux=2.329e-01, Uy=2.384e-01, p=1.670e-01, C=1.724e-01
+[epoch 036] train/loss=4.9597e-01 (sup=4.1674e-01, div=4.5039e-04, bc=5.8964e-01, sm=0.0000e+00, tb=1.1831e-01, back=2.8610e-01) | val/L_sup=4.9375e-01 | 8.7s
+       val MSE: Ux=9.071e-02, Uy=2.380e-01, p=5.738e-02, C=1.076e-01
+       val MAE: Ux=2.163e-01, Uy=2.411e-01, p=1.606e-01, C=1.811e-01
+[epoch 037] train/loss=5.0290e-01 (sup=4.2366e-01, div=5.6307e-04, bc=5.8968e-01, sm=0.0000e+00, tb=1.1762e-01, back=2.8678e-01) | val/L_sup=4.9293e-01 | 8.6s
+       val MSE: Ux=9.946e-02, Uy=2.346e-01, p=5.221e-02, C=1.067e-01
+       val MAE: Ux=2.268e-01, Uy=2.453e-01, p=1.522e-01, C=1.844e-01
+[epoch 038] train/loss=4.9271e-01 (sup=4.1369e-01, div=4.6575e-04, bc=5.8797e-01, sm=0.0000e+00, tb=1.1911e-01, back=2.8432e-01) | val/L_sup=4.7451e-01 | 8.5s
+       val MSE: Ux=1.014e-01, Uy=2.204e-01, p=5.487e-02, C=9.793e-02
+       val MAE: Ux=2.265e-01, Uy=2.305e-01, p=1.523e-01, C=1.678e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.7451e-01)
+[epoch 039] train/loss=4.8304e-01 (sup=4.0263e-01, div=4.0963e-04, bc=6.0222e-01, sm=0.0000e+00, tb=1.1854e-01, back=2.8450e-01) | val/L_sup=4.7995e-01 | 8.2s
+       val MSE: Ux=1.022e-01, Uy=2.370e-01, p=5.372e-02, C=8.705e-02
+       val MAE: Ux=2.321e-01, Uy=2.433e-01, p=1.554e-01, C=1.591e-01
+[epoch 040] train/loss=4.7834e-01 (sup=3.9811e-01, div=3.8223e-04, bc=5.9874e-01, sm=0.0000e+00, tb=1.2000e-01, back=2.8634e-01) | val/L_sup=4.7662e-01 | 8.2s
+       val MSE: Ux=9.126e-02, Uy=2.215e-01, p=6.146e-02, C=1.024e-01
+       val MAE: Ux=2.159e-01, Uy=2.286e-01, p=1.678e-01, C=1.709e-01
+[epoch 041] train/loss=4.7572e-01 (sup=3.9551e-01, div=4.1112e-04, bc=5.9846e-01, sm=0.0000e+00, tb=1.1860e-01, back=2.8793e-01) | val/L_sup=4.8164e-01 | 8.7s
+       val MSE: Ux=1.026e-01, Uy=2.229e-01, p=6.469e-02, C=9.144e-02
+       val MAE: Ux=2.306e-01, Uy=2.306e-01, p=1.660e-01, C=1.728e-01
+[epoch 042] train/loss=4.7312e-01 (sup=3.9248e-01, div=4.6828e-04, bc=6.0261e-01, sm=0.0000e+00, tb=1.1990e-01, back=2.8683e-01) | val/L_sup=4.3870e-01 | 8.5s
+       val MSE: Ux=9.100e-02, Uy=2.123e-01, p=4.805e-02, C=8.735e-02
+       val MAE: Ux=2.147e-01, Uy=2.313e-01, p=1.456e-01, C=1.647e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.3870e-01)
+[epoch 043] train/loss=4.7098e-01 (sup=3.9068e-01, div=4.0332e-04, bc=5.9862e-01, sm=0.0000e+00, tb=1.1920e-01, back=2.8877e-01) | val/L_sup=4.4910e-01 | 8.3s
+       val MSE: Ux=9.253e-02, Uy=2.123e-01, p=5.356e-02, C=9.070e-02
+       val MAE: Ux=2.163e-01, Uy=2.245e-01, p=1.500e-01, C=1.647e-01
+[epoch 044] train/loss=4.6419e-01 (sup=3.8304e-01, div=3.7640e-04, bc=6.0646e-01, sm=0.0000e+00, tb=1.2171e-01, back=2.8762e-01) | val/L_sup=4.4641e-01 | 8.5s
+       val MSE: Ux=8.850e-02, Uy=2.147e-01, p=5.884e-02, C=8.438e-02
+       val MAE: Ux=2.141e-01, Uy=2.266e-01, p=1.652e-01, C=1.604e-01
+[epoch 045] train/loss=4.6348e-01 (sup=3.8257e-01, div=4.3296e-04, bc=6.0591e-01, sm=0.0000e+00, tb=1.1945e-01, back=2.8616e-01) | val/L_sup=4.6944e-01 | 8.5s
+       val MSE: Ux=8.865e-02, Uy=2.305e-01, p=4.869e-02, C=1.016e-01
+       val MAE: Ux=2.127e-01, Uy=2.645e-01, p=1.449e-01, C=1.800e-01
+[epoch 046] train/loss=4.5557e-01 (sup=3.7432e-01, div=3.8636e-04, bc=6.0729e-01, sm=0.0000e+00, tb=1.2029e-01, back=2.8936e-01) | val/L_sup=4.5143e-01 | 8.3s
+       val MSE: Ux=9.094e-02, Uy=2.132e-01, p=5.428e-02, C=9.305e-02
+       val MAE: Ux=2.121e-01, Uy=2.284e-01, p=1.501e-01, C=1.669e-01
+[epoch 047] train/loss=4.5126e-01 (sup=3.6932e-01, div=4.0383e-04, bc=6.1420e-01, sm=0.0000e+00, tb=1.2011e-01, back=2.8950e-01) | val/L_sup=4.6225e-01 | 8.8s
+       val MSE: Ux=9.186e-02, Uy=2.192e-01, p=5.267e-02, C=9.851e-02
+       val MAE: Ux=2.172e-01, Uy=2.305e-01, p=1.503e-01, C=1.769e-01
+[epoch 048] train/loss=4.5189e-01 (sup=3.7009e-01, div=4.1256e-04, bc=6.1441e-01, sm=0.0000e+00, tb=1.2017e-01, back=2.8612e-01) | val/L_sup=4.7092e-01 | 8.2s
+       val MSE: Ux=8.814e-02, Uy=2.296e-01, p=5.099e-02, C=1.021e-01
+       val MAE: Ux=2.135e-01, Uy=2.432e-01, p=1.525e-01, C=1.714e-01
+[epoch 049] train/loss=4.4532e-01 (sup=3.6329e-01, div=3.1844e-04, bc=6.1495e-01, sm=0.0000e+00, tb=1.2083e-01, back=2.8916e-01) | val/L_sup=4.4346e-01 | 8.5s
+       val MSE: Ux=8.823e-02, Uy=2.169e-01, p=4.834e-02, C=8.995e-02
+       val MAE: Ux=2.106e-01, Uy=2.309e-01, p=1.454e-01, C=1.642e-01
+[epoch 050] train/loss=4.4060e-01 (sup=3.5767e-01, div=5.1616e-04, bc=6.2264e-01, sm=0.0000e+00, tb=1.2134e-01, back=2.9093e-01) | val/L_sup=4.1628e-01 | 8.2s
+       val MSE: Ux=8.729e-02, Uy=1.959e-01, p=4.478e-02, C=8.827e-02
+       val MAE: Ux=2.116e-01, Uy=2.169e-01, p=1.402e-01, C=1.614e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.1628e-01)
+[epoch 051] train/loss=4.3889e-01 (sup=3.5667e-01, div=3.2415e-04, bc=6.1745e-01, sm=0.0000e+00, tb=1.2189e-01, back=2.8706e-01) | val/L_sup=4.2832e-01 | 8.4s
+       val MSE: Ux=8.574e-02, Uy=1.967e-01, p=4.944e-02, C=9.641e-02
+       val MAE: Ux=2.083e-01, Uy=2.187e-01, p=1.470e-01, C=1.709e-01
+[epoch 052] train/loss=4.3800e-01 (sup=3.5457e-01, div=3.2159e-04, bc=6.2737e-01, sm=0.0000e+00, tb=1.2313e-01, back=2.9013e-01) | val/L_sup=4.3052e-01 | 8.6s
+       val MSE: Ux=9.247e-02, Uy=2.088e-01, p=4.699e-02, C=8.230e-02
+       val MAE: Ux=2.157e-01, Uy=2.240e-01, p=1.437e-01, C=1.539e-01
+[epoch 053] train/loss=4.3681e-01 (sup=3.5349e-01, div=3.0565e-04, bc=6.2624e-01, sm=0.0000e+00, tb=1.2148e-01, back=2.9190e-01) | val/L_sup=4.2961e-01 | 8.7s
+       val MSE: Ux=9.117e-02, Uy=1.958e-01, p=4.646e-02, C=9.613e-02
+       val MAE: Ux=2.149e-01, Uy=2.216e-01, p=1.423e-01, C=1.806e-01
+[epoch 054] train/loss=4.2889e-01 (sup=3.4552e-01, div=3.4976e-04, bc=6.2651e-01, sm=0.0000e+00, tb=1.2304e-01, back=2.9077e-01) | val/L_sup=4.2820e-01 | 8.4s
+       val MSE: Ux=8.188e-02, Uy=1.960e-01, p=5.294e-02, C=9.737e-02
+       val MAE: Ux=2.054e-01, Uy=2.172e-01, p=1.560e-01, C=1.781e-01
+[epoch 055] train/loss=4.2294e-01 (sup=3.3940e-01, div=2.7514e-04, bc=6.2917e-01, sm=0.0000e+00, tb=1.2176e-01, back=2.9013e-01) | val/L_sup=4.3512e-01 | 8.3s
+       val MSE: Ux=8.164e-02, Uy=2.058e-01, p=4.896e-02, C=9.868e-02
+       val MAE: Ux=2.027e-01, Uy=2.274e-01, p=1.489e-01, C=1.842e-01
+[epoch 056] train/loss=4.2116e-01 (sup=3.3758e-01, div=3.2804e-04, bc=6.2832e-01, sm=0.0000e+00, tb=1.2440e-01, back=2.8989e-01) | val/L_sup=4.1221e-01 | 8.1s
+       val MSE: Ux=7.999e-02, Uy=2.024e-01, p=4.721e-02, C=8.259e-02
+       val MAE: Ux=1.997e-01, Uy=2.223e-01, p=1.452e-01, C=1.504e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.1221e-01)
+[epoch 057] train/loss=4.1806e-01 (sup=3.3399e-01, div=2.8091e-04, bc=6.3280e-01, sm=0.0000e+00, tb=1.2231e-01, back=2.9300e-01) | val/L_sup=4.1322e-01 | 8.2s
+       val MSE: Ux=8.200e-02, Uy=1.989e-01, p=4.559e-02, C=8.677e-02
+       val MAE: Ux=2.016e-01, Uy=2.312e-01, p=1.410e-01, C=1.605e-01
+[epoch 058] train/loss=4.1146e-01 (sup=3.2782e-01, div=2.2595e-04, bc=6.2927e-01, sm=0.0000e+00, tb=1.2237e-01, back=2.9128e-01) | val/L_sup=4.1839e-01 | 8.4s
+       val MSE: Ux=8.412e-02, Uy=1.986e-01, p=4.443e-02, C=9.124e-02
+       val MAE: Ux=2.068e-01, Uy=2.179e-01, p=1.382e-01, C=1.656e-01
+[epoch 059] train/loss=4.1146e-01 (sup=3.2722e-01, div=2.4576e-04, bc=6.3620e-01, sm=0.0000e+00, tb=1.2216e-01, back=2.8990e-01) | val/L_sup=4.1091e-01 | 8.4s
+       val MSE: Ux=8.149e-02, Uy=2.004e-01, p=4.489e-02, C=8.414e-02
+       val MAE: Ux=2.014e-01, Uy=2.234e-01, p=1.438e-01, C=1.549e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.1091e-01)
+[epoch 060] train/loss=4.0825e-01 (sup=3.2372e-01, div=2.5750e-04, bc=6.3756e-01, sm=0.0000e+00, tb=1.2309e-01, back=2.9193e-01) | val/L_sup=4.1537e-01 | 8.3s
+       val MSE: Ux=8.231e-02, Uy=1.968e-01, p=4.879e-02, C=8.750e-02
+       val MAE: Ux=2.022e-01, Uy=2.226e-01, p=1.567e-01, C=1.670e-01
+[epoch 061] train/loss=4.0365e-01 (sup=3.1882e-01, div=2.4419e-04, bc=6.4054e-01, sm=0.0000e+00, tb=1.2416e-01, back=2.9080e-01) | val/L_sup=4.0940e-01 | 8.4s
+       val MSE: Ux=7.739e-02, Uy=1.982e-01, p=4.459e-02, C=8.924e-02
+       val MAE: Ux=1.949e-01, Uy=2.139e-01, p=1.431e-01, C=1.589e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=4.0940e-01)
+[epoch 062] train/loss=4.0206e-01 (sup=3.1727e-01, div=2.7900e-04, bc=6.4031e-01, sm=0.0000e+00, tb=1.2327e-01, back=2.9133e-01) | val/L_sup=3.9859e-01 | 8.3s
+       val MSE: Ux=7.983e-02, Uy=1.941e-01, p=4.043e-02, C=8.427e-02
+       val MAE: Ux=1.991e-01, Uy=2.158e-01, p=1.343e-01, C=1.525e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.9859e-01)
+[epoch 063] train/loss=3.9890e-01 (sup=3.1418e-01, div=2.3056e-04, bc=6.4006e-01, sm=0.0000e+00, tb=1.2358e-01, back=2.9011e-01) | val/L_sup=4.0624e-01 | 8.6s
+       val MSE: Ux=7.884e-02, Uy=2.034e-01, p=4.280e-02, C=8.122e-02
+       val MAE: Ux=1.973e-01, Uy=2.173e-01, p=1.378e-01, C=1.506e-01
+[epoch 064] train/loss=3.9792e-01 (sup=3.1277e-01, div=2.1402e-04, bc=6.4346e-01, sm=0.0000e+00, tb=1.2242e-01, back=2.9329e-01) | val/L_sup=3.8627e-01 | 8.5s
+       val MSE: Ux=7.732e-02, Uy=1.828e-01, p=4.313e-02, C=8.302e-02
+       val MAE: Ux=1.952e-01, Uy=2.092e-01, p=1.395e-01, C=1.548e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.8627e-01)
+[epoch 065] train/loss=3.9281e-01 (sup=3.0706e-01, div=1.9874e-04, bc=6.4985e-01, sm=0.0000e+00, tb=1.2306e-01, back=2.9188e-01) | val/L_sup=4.0779e-01 | 8.8s
+       val MSE: Ux=8.166e-02, Uy=1.879e-01, p=4.300e-02, C=9.525e-02
+       val MAE: Ux=2.040e-01, Uy=2.173e-01, p=1.392e-01, C=1.687e-01
+[epoch 066] train/loss=3.9079e-01 (sup=3.0537e-01, div=2.0723e-04, bc=6.4663e-01, sm=0.0000e+00, tb=1.2364e-01, back=2.9116e-01) | val/L_sup=4.0392e-01 | 8.4s
+       val MSE: Ux=8.881e-02, Uy=1.935e-01, p=4.216e-02, C=7.946e-02
+       val MAE: Ux=2.108e-01, Uy=2.148e-01, p=1.342e-01, C=1.508e-01
+[epoch 067] train/loss=3.8747e-01 (sup=3.0222e-01, div=2.0181e-04, bc=6.4443e-01, sm=0.0000e+00, tb=1.2308e-01, back=2.9260e-01) | val/L_sup=3.8485e-01 | 8.2s
+       val MSE: Ux=7.798e-02, Uy=1.858e-01, p=4.239e-02, C=7.868e-02
+       val MAE: Ux=1.976e-01, Uy=2.140e-01, p=1.343e-01, C=1.493e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.8485e-01)
+[epoch 068] train/loss=3.8525e-01 (sup=2.9979e-01, div=1.8446e-04, bc=6.4678e-01, sm=0.0000e+00, tb=1.2439e-01, back=2.9090e-01) | val/L_sup=3.8882e-01 | 8.1s
+       val MSE: Ux=7.817e-02, Uy=1.843e-01, p=4.085e-02, C=8.551e-02
+       val MAE: Ux=1.971e-01, Uy=2.110e-01, p=1.319e-01, C=1.574e-01
+[epoch 069] train/loss=3.8622e-01 (sup=3.0079e-01, div=1.7034e-04, bc=6.4612e-01, sm=0.0000e+00, tb=1.2335e-01, back=2.9273e-01) | val/L_sup=3.7714e-01 | 8.4s
+       val MSE: Ux=7.496e-02, Uy=1.841e-01, p=3.990e-02, C=7.821e-02
+       val MAE: Ux=1.931e-01, Uy=2.069e-01, p=1.326e-01, C=1.520e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.7714e-01)
+[epoch 070] train/loss=3.8221e-01 (sup=2.9541e-01, div=1.6456e-04, bc=6.5932e-01, sm=0.0000e+00, tb=1.2336e-01, back=2.9376e-01) | val/L_sup=3.7301e-01 | 8.0s
+       val MSE: Ux=7.369e-02, Uy=1.797e-01, p=3.956e-02, C=8.006e-02
+       val MAE: Ux=1.917e-01, Uy=2.067e-01, p=1.340e-01, C=1.479e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.7301e-01)
+[epoch 071] train/loss=3.7568e-01 (sup=2.8971e-01, div=1.6134e-04, bc=6.5130e-01, sm=0.0000e+00, tb=1.2479e-01, back=2.9158e-01) | val/L_sup=3.7549e-01 | 8.4s
+       val MSE: Ux=7.260e-02, Uy=1.823e-01, p=4.011e-02, C=8.045e-02
+       val MAE: Ux=1.888e-01, Uy=2.056e-01, p=1.321e-01, C=1.534e-01
+[epoch 072] train/loss=3.7419e-01 (sup=2.8794e-01, div=1.5539e-04, bc=6.5338e-01, sm=0.0000e+00, tb=1.2341e-01, back=2.9437e-01) | val/L_sup=3.6852e-01 | 8.0s
+       val MSE: Ux=7.545e-02, Uy=1.806e-01, p=3.698e-02, C=7.549e-02
+       val MAE: Ux=1.924e-01, Uy=2.107e-01, p=1.270e-01, C=1.472e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.6852e-01)
+[epoch 073] train/loss=3.7381e-01 (sup=2.8713e-01, div=1.6115e-04, bc=6.5864e-01, sm=0.0000e+00, tb=1.2527e-01, back=2.9075e-01) | val/L_sup=3.8391e-01 | 8.2s
+       val MSE: Ux=7.489e-02, Uy=1.882e-01, p=4.237e-02, C=7.849e-02
+       val MAE: Ux=1.919e-01, Uy=2.073e-01, p=1.350e-01, C=1.501e-01
+[epoch 074] train/loss=3.7036e-01 (sup=2.8379e-01, div=1.4493e-04, bc=6.5664e-01, sm=0.0000e+00, tb=1.2460e-01, back=2.9306e-01) | val/L_sup=3.5870e-01 | 8.6s
+       val MSE: Ux=7.268e-02, Uy=1.709e-01, p=3.874e-02, C=7.641e-02
+       val MAE: Ux=1.902e-01, Uy=2.016e-01, p=1.327e-01, C=1.499e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.5870e-01)
+[epoch 075] train/loss=3.6798e-01 (sup=2.8098e-01, div=1.3170e-04, bc=6.6117e-01, sm=0.0000e+00, tb=1.2512e-01, back=2.9246e-01) | val/L_sup=3.6493e-01 | 8.3s
+       val MSE: Ux=7.423e-02, Uy=1.746e-01, p=3.759e-02, C=7.849e-02
+       val MAE: Ux=1.911e-01, Uy=2.032e-01, p=1.268e-01, C=1.510e-01
+[epoch 076] train/loss=3.6544e-01 (sup=2.7858e-01, div=1.2044e-04, bc=6.5992e-01, sm=0.0000e+00, tb=1.2497e-01, back=2.9219e-01) | val/L_sup=3.7050e-01 | 8.5s
+       val MSE: Ux=7.539e-02, Uy=1.731e-01, p=4.319e-02, C=7.882e-02
+       val MAE: Ux=1.931e-01, Uy=2.033e-01, p=1.362e-01, C=1.529e-01
+[epoch 077] train/loss=3.6476e-01 (sup=2.7760e-01, div=1.1788e-04, bc=6.6220e-01, sm=0.0000e+00, tb=1.2431e-01, back=2.9430e-01) | val/L_sup=3.5931e-01 | 8.7s
+       val MSE: Ux=7.381e-02, Uy=1.733e-01, p=3.773e-02, C=7.452e-02
+       val MAE: Ux=1.901e-01, Uy=2.056e-01, p=1.284e-01, C=1.453e-01
+[epoch 078] train/loss=3.6018e-01 (sup=2.7294e-01, div=1.0942e-04, bc=6.6284e-01, sm=0.0000e+00, tb=1.2517e-01, back=2.9369e-01) | val/L_sup=3.5983e-01 | 7.8s
+       val MSE: Ux=7.329e-02, Uy=1.736e-01, p=3.840e-02, C=7.451e-02
+       val MAE: Ux=1.892e-01, Uy=2.013e-01, p=1.337e-01, C=1.439e-01
+[epoch 079] train/loss=3.5633e-01 (sup=2.6912e-01, div=1.1248e-04, bc=6.6293e-01, sm=0.0000e+00, tb=1.2393e-01, back=2.9414e-01) | val/L_sup=3.5973e-01 | 8.4s
+       val MSE: Ux=7.203e-02, Uy=1.744e-01, p=3.666e-02, C=7.666e-02
+       val MAE: Ux=1.880e-01, Uy=1.999e-01, p=1.262e-01, C=1.497e-01
+[epoch 080] train/loss=3.5566e-01 (sup=2.6811e-01, div=1.1155e-04, bc=6.6609e-01, sm=0.0000e+00, tb=1.2464e-01, back=2.9412e-01) | val/L_sup=3.6424e-01 | 8.8s
+       val MSE: Ux=7.389e-02, Uy=1.759e-01, p=3.724e-02, C=7.721e-02
+       val MAE: Ux=1.906e-01, Uy=2.038e-01, p=1.285e-01, C=1.469e-01
+[epoch 081] train/loss=3.5660e-01 (sup=2.6865e-01, div=9.2513e-05, bc=6.7003e-01, sm=0.0000e+00, tb=1.2495e-01, back=2.9389e-01) | val/L_sup=3.5556e-01 | 8.4s
+       val MSE: Ux=6.942e-02, Uy=1.719e-01, p=3.726e-02, C=7.695e-02
+       val MAE: Ux=1.839e-01, Uy=1.998e-01, p=1.270e-01, C=1.487e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.5556e-01)
+[epoch 082] train/loss=3.5468e-01 (sup=2.6676e-01, div=9.2918e-05, bc=6.7021e-01, sm=0.0000e+00, tb=1.2473e-01, back=2.9304e-01) | val/L_sup=3.5408e-01 | 8.5s
+       val MSE: Ux=7.239e-02, Uy=1.708e-01, p=3.684e-02, C=7.407e-02
+       val MAE: Ux=1.886e-01, Uy=2.000e-01, p=1.261e-01, C=1.441e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.5408e-01)
+[epoch 083] train/loss=3.5024e-01 (sup=2.6280e-01, div=8.5956e-05, bc=6.6452e-01, sm=0.0000e+00, tb=1.2414e-01, back=2.9548e-01) | val/L_sup=3.5431e-01 | 8.3s
+       val MSE: Ux=7.053e-02, Uy=1.691e-01, p=3.810e-02, C=7.656e-02
+       val MAE: Ux=1.851e-01, Uy=1.980e-01, p=1.291e-01, C=1.487e-01
+[epoch 084] train/loss=3.4901e-01 (sup=2.6148e-01, div=8.0505e-05, bc=6.6600e-01, sm=0.0000e+00, tb=1.2562e-01, back=2.9286e-01) | val/L_sup=3.6042e-01 | 8.2s
+       val MSE: Ux=7.218e-02, Uy=1.678e-01, p=3.803e-02, C=8.245e-02
+       val MAE: Ux=1.883e-01, Uy=1.977e-01, p=1.277e-01, C=1.571e-01
+[epoch 085] train/loss=3.4790e-01 (sup=2.5998e-01, div=8.1158e-05, bc=6.7021e-01, sm=0.0000e+00, tb=1.2553e-01, back=2.9216e-01) | val/L_sup=3.5430e-01 | 8.5s
+       val MSE: Ux=7.080e-02, Uy=1.663e-01, p=3.987e-02, C=7.731e-02
+       val MAE: Ux=1.867e-01, Uy=2.007e-01, p=1.306e-01, C=1.458e-01
+[epoch 086] train/loss=3.4791e-01 (sup=2.5948e-01, div=6.7699e-05, bc=6.7380e-01, sm=0.0000e+00, tb=1.2570e-01, back=2.9516e-01) | val/L_sup=3.5535e-01 | 8.1s
+       val MSE: Ux=7.088e-02, Uy=1.700e-01, p=3.824e-02, C=7.624e-02
+       val MAE: Ux=1.862e-01, Uy=1.989e-01, p=1.287e-01, C=1.497e-01
+[epoch 087] train/loss=3.4482e-01 (sup=2.5601e-01, div=6.5023e-05, bc=6.7668e-01, sm=0.0000e+00, tb=1.2578e-01, back=2.9691e-01) | val/L_sup=3.5060e-01 | 8.0s
+       val MSE: Ux=7.073e-02, Uy=1.681e-01, p=3.726e-02, C=7.453e-02
+       val MAE: Ux=1.859e-01, Uy=1.973e-01, p=1.266e-01, C=1.426e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.5060e-01)
+[epoch 088] train/loss=3.4223e-01 (sup=2.5415e-01, div=6.1903e-05, bc=6.7055e-01, sm=0.0000e+00, tb=1.2540e-01, back=2.9509e-01) | val/L_sup=3.4311e-01 | 8.0s
+       val MSE: Ux=6.926e-02, Uy=1.653e-01, p=3.641e-02, C=7.212e-02
+       val MAE: Ux=1.839e-01, Uy=1.997e-01, p=1.262e-01, C=1.426e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.4311e-01)
+[epoch 089] train/loss=3.3927e-01 (sup=2.5146e-01, div=5.8594e-05, bc=6.6797e-01, sm=0.0000e+00, tb=1.2539e-01, back=2.9469e-01) | val/L_sup=3.4415e-01 | 8.2s
+       val MSE: Ux=6.730e-02, Uy=1.680e-01, p=3.663e-02, C=7.222e-02
+       val MAE: Ux=1.800e-01, Uy=1.976e-01, p=1.254e-01, C=1.419e-01
+[epoch 090] train/loss=3.4091e-01 (sup=2.5208e-01, div=5.4745e-05, bc=6.7691e-01, sm=0.0000e+00, tb=1.2651e-01, back=2.9620e-01) | val/L_sup=3.4579e-01 | 8.0s
+       val MSE: Ux=7.111e-02, Uy=1.666e-01, p=3.623e-02, C=7.184e-02
+       val MAE: Ux=1.856e-01, Uy=1.971e-01, p=1.246e-01, C=1.395e-01
+[epoch 091] train/loss=3.4187e-01 (sup=2.5243e-01, div=5.3318e-05, bc=6.8407e-01, sm=0.0000e+00, tb=1.2543e-01, back=2.9517e-01) | val/L_sup=3.4342e-01 | 7.9s
+       val MSE: Ux=6.978e-02, Uy=1.663e-01, p=3.588e-02, C=7.140e-02
+       val MAE: Ux=1.847e-01, Uy=1.980e-01, p=1.246e-01, C=1.438e-01
+[epoch 092] train/loss=3.3649e-01 (sup=2.4795e-01, div=4.6057e-05, bc=6.7540e-01, sm=0.0000e+00, tb=1.2568e-01, back=2.9424e-01) | val/L_sup=3.4751e-01 | 9.2s
+       val MSE: Ux=7.084e-02, Uy=1.693e-01, p=3.617e-02, C=7.121e-02
+       val MAE: Ux=1.871e-01, Uy=1.978e-01, p=1.251e-01, C=1.400e-01
+[epoch 093] train/loss=3.3703e-01 (sup=2.4788e-01, div=4.7559e-05, bc=6.8014e-01, sm=0.0000e+00, tb=1.2651e-01, back=2.9596e-01) | val/L_sup=3.4938e-01 | 8.5s
+       val MSE: Ux=6.987e-02, Uy=1.705e-01, p=3.613e-02, C=7.290e-02
+       val MAE: Ux=1.843e-01, Uy=2.011e-01, p=1.258e-01, C=1.415e-01
+[epoch 094] train/loss=3.3439e-01 (sup=2.4515e-01, div=3.9606e-05, bc=6.8233e-01, sm=0.0000e+00, tb=1.2661e-01, back=2.9338e-01) | val/L_sup=3.3828e-01 | 8.7s
+       val MSE: Ux=6.824e-02, Uy=1.647e-01, p=3.485e-02, C=7.051e-02
+       val MAE: Ux=1.819e-01, Uy=1.987e-01, p=1.222e-01, C=1.387e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3828e-01)
+[epoch 095] train/loss=3.3256e-01 (sup=2.4314e-01, div=3.3429e-05, bc=6.8312e-01, sm=0.0000e+00, tb=1.2611e-01, back=2.9594e-01) | val/L_sup=3.3842e-01 | 8.5s
+       val MSE: Ux=7.108e-02, Uy=1.600e-01, p=3.688e-02, C=7.046e-02
+       val MAE: Ux=1.859e-01, Uy=1.928e-01, p=1.260e-01, C=1.396e-01
+[epoch 096] train/loss=3.3126e-01 (sup=2.4205e-01, div=3.3063e-05, bc=6.8236e-01, sm=0.0000e+00, tb=1.2441e-01, back=2.9489e-01) | val/L_sup=3.3723e-01 | 8.7s
+       val MSE: Ux=6.683e-02, Uy=1.632e-01, p=3.583e-02, C=7.136e-02
+       val MAE: Ux=1.796e-01, Uy=1.941e-01, p=1.245e-01, C=1.401e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3723e-01)
+[epoch 097] train/loss=3.3041e-01 (sup=2.4060e-01, div=2.9950e-05, bc=6.8710e-01, sm=0.0000e+00, tb=1.2685e-01, back=2.9504e-01) | val/L_sup=3.3913e-01 | 8.7s
+       val MSE: Ux=6.764e-02, Uy=1.659e-01, p=3.462e-02, C=7.096e-02
+       val MAE: Ux=1.807e-01, Uy=1.958e-01, p=1.217e-01, C=1.415e-01
+[epoch 098] train/loss=3.2854e-01 (sup=2.3896e-01, div=2.5462e-05, bc=6.8566e-01, sm=0.0000e+00, tb=1.2568e-01, back=2.9456e-01) | val/L_sup=3.3360e-01 | 8.8s
+       val MSE: Ux=6.889e-02, Uy=1.596e-01, p=3.455e-02, C=7.055e-02
+       val MAE: Ux=1.828e-01, Uy=1.932e-01, p=1.219e-01, C=1.388e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3360e-01)
+[epoch 099] train/loss=3.2785e-01 (sup=2.3853e-01, div=2.2250e-05, bc=6.8260e-01, sm=0.0000e+00, tb=1.2613e-01, back=2.9493e-01) | val/L_sup=3.3664e-01 | 8.5s
+       val MSE: Ux=6.763e-02, Uy=1.635e-01, p=3.512e-02, C=7.038e-02
+       val MAE: Ux=1.810e-01, Uy=1.938e-01, p=1.234e-01, C=1.380e-01
+[epoch 100] train/loss=3.2683e-01 (sup=2.3704e-01, div=2.2010e-05, bc=6.8767e-01, sm=0.0000e+00, tb=1.2708e-01, back=2.9337e-01) | val/L_sup=3.4288e-01 | 8.3s
+       val MSE: Ux=7.015e-02, Uy=1.669e-01, p=3.467e-02, C=7.111e-02
+       val MAE: Ux=1.849e-01, Uy=1.969e-01, p=1.218e-01, C=1.402e-01
+[epoch 101] train/loss=3.2639e-01 (sup=2.3755e-01, div=2.0840e-05, bc=6.7873e-01, sm=0.0000e+00, tb=1.2629e-01, back=2.9302e-01) | val/L_sup=3.3730e-01 | 8.6s
+       val MSE: Ux=6.773e-02, Uy=1.640e-01, p=3.480e-02, C=7.076e-02
+       val MAE: Ux=1.811e-01, Uy=1.972e-01, p=1.221e-01, C=1.400e-01
+[epoch 102] train/loss=3.2438e-01 (sup=2.3542e-01, div=1.6630e-05, bc=6.7992e-01, sm=0.0000e+00, tb=1.2583e-01, back=2.9346e-01) | val/L_sup=3.3730e-01 | 8.0s
+       val MSE: Ux=6.712e-02, Uy=1.644e-01, p=3.531e-02, C=7.045e-02
+       val MAE: Ux=1.799e-01, Uy=1.952e-01, p=1.230e-01, C=1.379e-01
+[epoch 103] train/loss=3.2552e-01 (sup=2.3576e-01, div=1.4012e-05, bc=6.8679e-01, sm=0.0000e+00, tb=1.2618e-01, back=2.9554e-01) | val/L_sup=3.3685e-01 | 8.4s
+       val MSE: Ux=6.760e-02, Uy=1.642e-01, p=3.436e-02, C=7.067e-02
+       val MAE: Ux=1.805e-01, Uy=1.949e-01, p=1.214e-01, C=1.388e-01
+[epoch 104] train/loss=3.2458e-01 (sup=2.3442e-01, div=1.3510e-05, bc=6.9077e-01, sm=0.0000e+00, tb=1.2651e-01, back=2.9511e-01) | val/L_sup=3.3978e-01 | 8.7s
+       val MSE: Ux=6.938e-02, Uy=1.631e-01, p=3.494e-02, C=7.241e-02
+       val MAE: Ux=1.830e-01, Uy=1.941e-01, p=1.220e-01, C=1.420e-01
+[epoch 105] train/loss=3.2412e-01 (sup=2.3413e-01, div=1.1595e-05, bc=6.8941e-01, sm=0.0000e+00, tb=1.2646e-01, back=2.9439e-01) | val/L_sup=3.3675e-01 | 8.3s
+       val MSE: Ux=6.771e-02, Uy=1.633e-01, p=3.498e-02, C=7.078e-02
+       val MAE: Ux=1.808e-01, Uy=1.943e-01, p=1.222e-01, C=1.393e-01
+[epoch 106] train/loss=3.2271e-01 (sup=2.3279e-01, div=9.5326e-06, bc=6.8785e-01, sm=0.0000e+00, tb=1.2600e-01, back=2.9667e-01) | val/L_sup=3.3313e-01 | 8.1s
+       val MSE: Ux=6.700e-02, Uy=1.613e-01, p=3.451e-02, C=7.037e-02
+       val MAE: Ux=1.796e-01, Uy=1.933e-01, p=1.215e-01, C=1.390e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3313e-01)
+[epoch 107] train/loss=3.2201e-01 (sup=2.3186e-01, div=8.0556e-06, bc=6.9154e-01, sm=0.0000e+00, tb=1.2602e-01, back=2.9380e-01) | val/L_sup=3.3338e-01 | 8.9s
+       val MSE: Ux=6.682e-02, Uy=1.618e-01, p=3.463e-02, C=7.008e-02
+       val MAE: Ux=1.797e-01, Uy=1.933e-01, p=1.217e-01, C=1.374e-01
+[epoch 108] train/loss=3.2161e-01 (sup=2.3148e-01, div=6.6469e-06, bc=6.9082e-01, sm=0.0000e+00, tb=1.2628e-01, back=2.9475e-01) | val/L_sup=3.3194e-01 | 8.2s
+       val MSE: Ux=6.731e-02, Uy=1.604e-01, p=3.449e-02, C=6.973e-02
+       val MAE: Ux=1.803e-01, Uy=1.929e-01, p=1.214e-01, C=1.378e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3194e-01)
+[epoch 109] train/loss=3.2205e-01 (sup=2.3174e-01, div=6.1176e-06, bc=6.9125e-01, sm=0.0000e+00, tb=1.2731e-01, back=2.9624e-01) | val/L_sup=3.3255e-01 | 8.2s
+       val MSE: Ux=6.686e-02, Uy=1.614e-01, p=3.456e-02, C=6.973e-02
+       val MAE: Ux=1.797e-01, Uy=1.933e-01, p=1.214e-01, C=1.372e-01
+[epoch 110] train/loss=3.2097e-01 (sup=2.3054e-01, div=4.6305e-06, bc=6.9338e-01, sm=0.0000e+00, tb=1.2777e-01, back=2.9420e-01) | val/L_sup=3.3258e-01 | 8.0s
+       val MSE: Ux=6.744e-02, Uy=1.607e-01, p=3.476e-02, C=6.969e-02
+       val MAE: Ux=1.803e-01, Uy=1.931e-01, p=1.216e-01, C=1.375e-01
+[epoch 111] train/loss=3.1976e-01 (sup=2.2978e-01, div=3.7800e-06, bc=6.8899e-01, sm=0.0000e+00, tb=1.2689e-01, back=2.9460e-01) | val/L_sup=3.3317e-01 | 8.3s
+       val MSE: Ux=6.729e-02, Uy=1.614e-01, p=3.456e-02, C=6.989e-02
+       val MAE: Ux=1.801e-01, Uy=1.932e-01, p=1.211e-01, C=1.384e-01
+[epoch 112] train/loss=3.1892e-01 (sup=2.2962e-01, div=2.9375e-06, bc=6.8168e-01, sm=0.0000e+00, tb=1.2739e-01, back=2.9524e-01) | val/L_sup=3.3275e-01 | 8.4s
+       val MSE: Ux=6.695e-02, Uy=1.613e-01, p=3.471e-02, C=6.976e-02
+       val MAE: Ux=1.796e-01, Uy=1.929e-01, p=1.216e-01, C=1.377e-01
+[epoch 113] train/loss=3.2007e-01 (sup=2.3013e-01, div=2.3520e-06, bc=6.8803e-01, sm=0.0000e+00, tb=1.2654e-01, back=2.9626e-01) | val/L_sup=3.3133e-01 | 8.7s
+       val MSE: Ux=6.716e-02, Uy=1.601e-01, p=3.450e-02, C=6.958e-02
+       val MAE: Ux=1.799e-01, Uy=1.927e-01, p=1.213e-01, C=1.372e-01
+  ↳ salvato checkpoint: ckpts/fold1_best.pt (val=3.3133e-01)
+[epoch 114] train/loss=3.1992e-01 (sup=2.2959e-01, div=1.8827e-06, bc=6.9285e-01, sm=0.0000e+00, tb=1.2698e-01, back=2.9398e-01) | val/L_sup=3.3185e-01 | 8.3s
+       val MSE: Ux=6.660e-02, Uy=1.609e-01, p=3.470e-02, C=6.963e-02
+       val MAE: Ux=1.791e-01, Uy=1.928e-01, p=1.216e-01, C=1.372e-01
+[epoch 115] train/loss=3.1806e-01 (sup=2.2826e-01, div=1.2437e-06, bc=6.8687e-01, sm=0.0000e+00, tb=1.2635e-01, back=2.9601e-01) | val/L_sup=3.3219e-01 | 8.4s
+       val MSE: Ux=6.699e-02, Uy=1.611e-01, p=3.460e-02, C=6.955e-02
+       val MAE: Ux=1.798e-01, Uy=1.928e-01, p=1.213e-01, C=1.374e-01
+[epoch 116] train/loss=3.1837e-01 (sup=2.2882e-01, div=9.8732e-07, bc=6.8444e-01, sm=0.0000e+00, tb=1.2648e-01, back=2.9564e-01) | val/L_sup=3.3244e-01 | 8.7s
+       val MSE: Ux=6.688e-02, Uy=1.612e-01, p=3.463e-02, C=6.977e-02
+       val MAE: Ux=1.797e-01, Uy=1.928e-01, p=1.214e-01, C=1.377e-01
+[epoch 117] train/loss=3.1875e-01 (sup=2.2864e-01, div=6.2472e-07, bc=6.8985e-01, sm=0.0000e+00, tb=1.2617e-01, back=2.9642e-01) | val/L_sup=3.3170e-01 | 8.4s
+       val MSE: Ux=6.687e-02, Uy=1.607e-01, p=3.452e-02, C=6.960e-02
+       val MAE: Ux=1.796e-01, Uy=1.927e-01, p=1.212e-01, C=1.373e-01
+[epoch 118] train/loss=3.1773e-01 (sup=2.2838e-01, div=4.3709e-07, bc=6.8291e-01, sm=0.0000e+00, tb=1.2728e-01, back=2.9402e-01) | val/L_sup=3.3182e-01 | 9.0s
+       val MSE: Ux=6.676e-02, Uy=1.609e-01, p=3.454e-02, C=6.965e-02
+       val MAE: Ux=1.794e-01, Uy=1.927e-01, p=1.213e-01, C=1.374e-01
+[epoch 119] train/loss=3.1806e-01 (sup=2.2770e-01, div=3.4192e-07, bc=6.9171e-01, sm=0.0000e+00, tb=1.2629e-01, back=2.9755e-01) | val/L_sup=3.3173e-01 | 8.3s
+       val MSE: Ux=6.679e-02, Uy=1.608e-01, p=3.449e-02, C=6.964e-02
+       val MAE: Ux=1.794e-01, Uy=1.928e-01, p=1.212e-01, C=1.373e-01
+[epoch 120] train/loss=3.1803e-01 (sup=2.2868e-01, div=2.5085e-07, bc=6.8213e-01, sm=0.0000e+00, tb=1.2628e-01, back=2.9634e-01) | val/L_sup=3.3167e-01 | 8.6s
+       val MSE: Ux=6.678e-02, Uy=1.608e-01, p=3.450e-02, C=6.963e-02
+       val MAE: Ux=1.794e-01, Uy=1.927e-01, p=1.212e-01, C=1.373e-01
+[train] Finito. Best val=3.3133e-01

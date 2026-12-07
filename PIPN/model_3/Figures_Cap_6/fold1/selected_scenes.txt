@@ -1,0 +1,3 @@
+best: Simulazione_0365 | F1=0.980198
+median: Simulazione_0623 | F1=0.947506
+worst: Simulazione_0555 | F1=0.830434

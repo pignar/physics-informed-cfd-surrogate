@@ -1,0 +1,56 @@
+{
+  "metrics": {
+    "Ma_mean": 0.10439593500928744,
+    "div_abs_mean": 8.857479363918793e-05,
+    "Re": 188.05182608133413,
+    "Pe": 313.4197101355569,
+    "L_def": "channel_height",
+    "Uref": 0.06027302117991479,
+    "rho": {
+      "min": 0.9913811698172992,
+      "max": 1.0217479078458338,
+      "std": 0.005483676191559109
+    },
+    "rho_bulk": {
+      "min": 0.9913811698172992,
+      "max": 1.0217479078458338,
+      "std": 0.005170045125350515
+    },
+    "rho_dev_bulk": 0.021747907845833803,
+    "scalar_flux_out_approx": 0.01964112921018314,
+    "stationarity": {
+      "U_bulk_delta_500": 6.3981860226602905e-09,
+      "U_bulk_std_500": 4.729967682904929e-09,
+      "C_bulk_delta_500": 1.4278442541546324e-05,
+      "C_bulk_std_500": 4.126257871148198e-06,
+      "P_bulk_delta_500": 2.9400525367127145e-08,
+      "P_bulk_std_500": 9.314634795383696e-09,
+      "U_max_std_over_mean_500": 0.012284828012966717,
+      "p_max_std_over_mean_500": 0.5104014158992468,
+      "C_max_std_over_mean_500": 0.012395906984747657,
+      "U_mean_std_over_mean_500": 1.926413283160877e-05,
+      "p_mean_std_over_mean_500": 0.00016709466033323268,
+      "C_mean_std_over_mean_500": 0.0007593561653082556,
+      "U_p99_std_over_mean_500": 0.00021807924278151907,
+      "p_p99_std_over_mean_500": 0.0013446491377816026,
+      "C_p99_std_over_mean_500": 0.009191714162194517,
+      "steady_threshold": 0.01,
+      "steady_ok_all": true,
+      "steps_done": 6800,
+      "steps_target": 12000
+    }
+  },
+  "expected": {
+    "Ma_mean_max": 0.3,
+    "div_abs_mean_max": 0.01,
+    "rho_deviation_max": 0.03,
+    "rho_deviation_bulk_max": 0.04
+  },
+  "checks": {
+    "mach_ok": true,
+    "div_ok": true,
+    "rho_ok": true,
+    "rho_bulk_ok": true,
+    "rho_positive_ok": true
+  }
+}

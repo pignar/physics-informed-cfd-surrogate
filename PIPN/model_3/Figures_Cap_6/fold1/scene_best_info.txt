@@ -1,0 +1,5 @@
+tag: scene_best
+scene: Simulazione_0365
+F1: 0.980198
+viz_dir: PIPN/model_3/viz/fold1/viz_test_scene_0365
+exported: ['scene_best_fields_Ux.pdf', 'scene_best_fields_Uy.pdf', 'scene_best_fields_p.pdf', 'scene_best_fields_C.pdf', 'scene_best_plume_overlay.pdf', 'scene_best_divergence.pdf', 'scene_best_C_histogram.pdf']

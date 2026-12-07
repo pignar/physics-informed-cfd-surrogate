@@ -1,0 +1,5 @@
+tag: scene_median
+scene: Simulazione_0623
+F1: 0.947506
+viz_dir: PIPN/model_3/viz/fold1/viz_test_scene_0623
+exported: ['scene_median_fields_Ux.pdf', 'scene_median_fields_Uy.pdf', 'scene_median_fields_p.pdf', 'scene_median_fields_C.pdf', 'scene_median_plume_overlay.pdf', 'scene_median_divergence.pdf', 'scene_median_C_histogram.pdf']
